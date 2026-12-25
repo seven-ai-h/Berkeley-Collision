@@ -29,4 +29,4 @@ The data only has years where an intersection had at least one reported collisio
 
 ## Team
 
-Hiro Xiangyuan (random forest), Bryan Yu, Trinity Nguyen, Alexa Munoz Chavez, Jaiya Kaur Marie Labana
+Hirotaka Aihara (random forest), Bryan Yu, Trinity Nguyen, Alexa Munoz Chavez, Jaiya Kaur Marie Labana
